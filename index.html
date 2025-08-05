@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinema na Raça - Produtora Audiovisual</title>
+    <meta name="description" content="Produtora audiovisual que valoriza a diversidade cultural brasileira, promovendo inclusão e representatividade no cinema nacional.">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="css/style.css" as="style">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" as="style">
+    
+    <!-- Stylesheets -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/logo/favicon.ico">
+</head>
+<body data-theme="dark">
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">
+                    <span class="logo-text">Cinema na Raça</span>
+                </a>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Início</a>
+                <a href="#about" class="nav-link">Sobre</a>
+                <a href="#portfolio" class="nav-link">Portfólio</a>
+                <a href="#gallery" class="nav-link">Galeria</a>
+                <a href="#casting" class="nav-link">Casting</a>
+                <a href="#courses" class="nav-link">Cursos</a>
+                <a href="#contact" class="nav-link">Contato</a>
+            </div>
+            
+            <div class="nav-controls">
+                <button class="podcast-player-toggle" id="podcast-toggle" aria-label="Abrir player de podcast">
+                    <i class="fas fa-podcast"></i>
+                </button>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Alternar tema">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                Transformando histórias em cinema
+            </h1>
+            <p class="hero-subtitle">
+                Conectando culturas através da arte audiovisual
+            </p>
+            <div class="hero-actions">
+                <a href="#register" class="btn btn-primary">Inscreva-se</a>
+                <a href="#portfolio" class="btn btn-secondary">Ver Portfólio</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="register" class="section registration">
+        <div class="container">
+            <div class="section-header">
+                <h2>Inscrições</h2>
+                <p>Faça parte da nossa comunidade audiovisual</p>
+            </div>
+            
+            <div class="registration-content">
+                <form class="registration-form" id="registration-form">
+                    <div class="form-group">
+                        <label for="name">Nome Completo</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="interest">Área de Interesse</label>
+                        <select id="interest" name="interest" required>
+                            <option value="">Selecione uma área</option>
+                            <option value="direcao">Direção</option>
+                            <option value="producao">Produção</option>
+                            <option value="roteiro">Roteiro</option>
+                            <option value="fotografia">Fotografia</option>
+                            <option value="edicao">Edição</option>
+                            <option value="som">Som</option>
+                            <option value="atuacao">Atuação</option>
+                            <option value="arte">Arte</option>
+                            <option value="outros">Outros</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Enviar Inscrição</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header">
+                <h2>Sobre Nós</h2>
+                <p>Conheça nossa história e propósito</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="about-intro">
+                        <p>A Cinema na Raça é uma produtora audiovisual comprometida com a valorização da diversidade cultural brasileira. Nascemos da necessidade de amplificar vozes e histórias que muitas vezes ficam à margem da grande mídia.</p>
+                        
+                        <p>Nossa equipe multidisciplinar trabalha com paixão e dedicação para criar conteúdos que não apenas entretenham, mas também eduquem, inspirem e transformem realidades através da arte cinematográfica.</p>
+                    </div>
+                    
+                    <div class="mission-vision-values">
+                        <div class="mvv-item">
+                            <h3><i class="fas fa-bullseye"></i> Missão</h3>
+                            <p>Produzir conteúdo audiovisual de qualidade que valorize a diversidade cultural brasileira, promovendo inclusão e representatividade no cinema nacional.</p>
+                        </div>
+                        
+                        <div class="mvv-item">
+                            <h3><i class="fas fa-eye"></i> Visão</h3>
+                            <p>Ser referência na produção audiovisual independente, reconhecida pela excelência técnica e compromisso social.</p>
+                        </div>
+                        
+                        <div class="mvv-item">
+                            <h3><i class="fas fa-heart"></i> Valores</h3>
+                            <ul>
+                                <li><strong>Diversidade:</strong> Celebramos todas as formas de expressão cultural</li>
+                                <li><strong>Qualidade:</strong> Excelência técnica em cada projeto</li>
+                                <li><strong>Colaboração:</strong> Trabalho em equipe e parcerias sólidas</li>
+                                <li><strong>Inovação:</strong> Sempre buscando novas formas de contar histórias</li>
+                                <li><strong>Responsabilidade Social:</strong> Cinema como ferramenta de transformação</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Testimonials -->
+            <div class="testimonials">
+                <h3>Depoimentos</h3>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Trabalhar com a Cinema na Raça foi uma experiência transformadora. A dedicação da equipe em contar histórias autênticas é inspiradora."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Maria Silva</h4>
+                                <span>Diretora</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"A qualidade técnica e o compromisso social da produtora fazem toda a diferença. Recomendo sem hesitar."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>João Santos</h4>
+                                <span>Produtor Executivo</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Um espaço onde a criatividade encontra propósito. A Cinema na Raça está mudando o cenário audiovisual brasileiro."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Ana Costa</h4>
+                                <span>Roteirista</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2>Portfólio</h2>
+                <p>Nossos principais projetos audiovisuais</p>
+            </div>
+            
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="curta">Curtas</button>
+                <button class="filter-btn" data-filter="documentario">Documentários</button>
+                <button class="filter-btn" data-filter="comercial">Comerciais</button>
+                <button class="filter-btn" data-filter="institucional">Institucionais</button>
+            </div>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="curta">
+                    <div class="portfolio-video">
+                        <div class="video-placeholder">
+                            <i class="fas fa-play"></i>
+                            <p>Curta-metragem "Raízes"</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Raízes</h3>
+                        <p>Um curta-metragem que explora as tradições culturais do interior brasileiro através de três gerações de uma família.</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">Drama</span>
+                            <span class="tag">2023</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="documentario">
+                    <div class="portfolio-video">
+                        <div class="video-placeholder">
+                            <i class="fas fa-play"></i>
+                            <p>Documentário "Vozes do Sertão"</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Vozes do Sertão</h3>
+                        <p>Documentário que retrata a vida e as histórias dos moradores do sertão nordestino, suas lutas e conquistas.</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">Documentário</span>
+                            <span class="tag">2023</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="comercial">
+                    <div class="portfolio-video">
+                        <div class="video-placeholder">
+                            <i class="fas fa-play"></i>
+                            <p>Comercial "Cultura Viva"</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Cultura Viva</h3>
+                        <p>Campanha publicitária celebrando a diversidade cultural brasileira para uma marca de produtos regionais.</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">Comercial</span>
+                            <span class="tag">2024</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="institucional">
+                    <div class="portfolio-video">
+                        <div class="video-placeholder">
+                            <i class="fas fa-play"></i>
+                            <p>Vídeo Institucional ONG</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Transformando Vidas</h3>
+                        <p>Vídeo institucional para ONG que trabalha com educação e cultura em comunidades carentes.</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">Institucional</span>
+                            <span class="tag">2024</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Galeria de Mídia</h2>
+                <p>Bastidores e momentos especiais dos nossos projetos</p>
+            </div>
+            
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="making-of">Making-of</button>
+                <button class="filter-btn" data-filter="eventos">Eventos</button>
+                <button class="filter-btn" data-filter="equipe">Equipe</button>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="making-of">
+                    <div class="gallery-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn" data-action="view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="gallery-info">
+                        <h4>Gravação "Raízes"</h4>
+                        <p>Bastidores da filmagem do curta-metragem</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="eventos">
+                    <div class="gallery-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn" data-action="view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="gallery-info">
+                        <h4>Festival de Cinema</h4>
+                        <p>Participação em festival regional</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="equipe">
+                    <div class="gallery-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn" data-action="view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="gallery-info">
+                        <h4>Equipe Técnica</h4>
+                        <p>Nossa equipe em ação</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="making-of">
+                    <div class="gallery-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn" data-action="play">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="gallery-info">
+                        <h4>Making-of Documentário</h4>
+                        <p>Processo criativo do documentário</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="eventos">
+                    <div class="gallery-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn" data-action="view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="gallery-info">
+                        <h4>Premiação</h4>
+                        <p>Reconhecimento do nosso trabalho</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="equipe">
+                    <div class="gallery-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn" data-action="view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="gallery-info">
+                        <h4>Workshop</h4>
+                        <p>Capacitação da equipe</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Casting Section -->
+    <section id="casting" class="section casting">
+        <div class="container">
+            <div class="section-header">
+                <h2>Casting</h2>
+                <p>Oportunidades para talentos em nossos projetos</p>
+            </div>
+            
+            <div class="casting-content">
+                <div class="casting-intro">
+                    <h3>Faça Parte dos Nossos Projetos</h3>
+                    <p>Estamos sempre em busca de novos talentos para integrar nossos projetos audiovisuais. Se você tem paixão pela arte e quer fazer parte de histórias que transformam, esta é sua oportunidade.</p>
+                </div>
+                
+                <div class="casting-roles">
+                    <h3>Oportunidades Disponíveis</h3>
+                    <div class="roles-grid">
+                        <div class="role-card">
+                            <h4>Atores/Atrizes</h4>
+                            <p>Buscamos talentos diversos para papéis principais e coadjuvantes em nossos próximos projetos.</p>
+                            <ul>
+                                <li>Experiência em teatro ou cinema</li>
+                                <li>Disponibilidade para ensaios</li>
+                                <li>Perfil versátil</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="role-card">
+                            <h4>Figurantes</h4>
+                            <p>Oportunidades para participar como figurante em cenas de multidão e ambientação.</p>
+                            <ul>
+                                <li>Não requer experiência prévia</li>
+                                <li>Disponibilidade de horário</li>
+                                <li>Pontualidade e profissionalismo</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="role-card">
+                            <h4>Dubladores</h4>
+                            <p>Profissionais de voz para dublagem e narração em documentários e comerciais.</p>
+                            <ul>
+                                <li>Experiência em locução</li>
+                                <li>Boa dicção e interpretação</li>
+                                <li>Estúdio próprio (diferencial)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="casting-form-container">
+                    <h3>Inscrição para Casting</h3>
+                    <form class="casting-form" id="casting-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="casting-name">Nome Completo</label>
+                                <input type="text" id="casting-name" name="name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="casting-email">E-mail</label>
+                                <input type="email" id="casting-email" name="email" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="casting-phone">Telefone</label>
+                                <input type="tel" id="casting-phone" name="phone" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="casting-age">Idade</label>
+                                <input type="number" id="casting-age" name="age" min="16" max="80" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="casting-role">Área de Interesse</label>
+                            <select id="casting-role" name="role" required>
+                                <option value="">Selecione uma área</option>
+                                <option value="ator">Ator/Atriz</option>
+                                <option value="figurante">Figurante</option>
+                                <option value="dublador">Dublador/Narrador</option>
+                                <option value="outros">Outros</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="casting-experience">Experiência Prévia</label>
+                            <textarea id="casting-experience" name="experience" rows="4" placeholder="Descreva sua experiência em audiovisual, teatro, ou áreas relacionadas..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="casting-portfolio">Portfolio/Reel (URL)</label>
+                            <input type="url" id="casting-portfolio" name="portfolio" placeholder="https://...">
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Enviar Inscrição</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="section courses">
+        <div class="container">
+            <div class="section-header">
+                <h2>Cursos e Workshops</h2>
+                <p>Capacitação profissional em audiovisual</p>
+            </div>
+            
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-video"></i>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Direção de Cinema</h3>
+                        <p>Workshop intensivo sobre direção cinematográfica, cobrindo desde pré-produção até finalização.</p>
+                        <div class="course-details">
+                            <div class="course-info">
+                                <span><i class="fas fa-calendar"></i> 15-17 de Março</span>
+                                <span><i class="fas fa-clock"></i> 20h</span>
+                                <span><i class="fas fa-users"></i> 15 vagas</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-secondary">Saiba Mais</button>
+                    </div>
+                </div>
+                
+                <div class="course-card">
+                    <div class="course-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Fotografia Cinematográfica</h3>
+                        <p>Técnicas avançadas de fotografia para cinema, iluminação e composição visual.</p>
+                        <div class="course-details">
+                            <div class="course-info">
+                                <span><i class="fas fa-calendar"></i> 22-24 de Março</span>
+                                <span><i class="fas fa-clock"></i> 18h</span>
+                                <span><i class="fas fa-users"></i> 12 vagas</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-secondary">Saiba Mais</button>
+                    </div>
+                </div>
+                
+                <div class="course-card">
+                    <div class="course-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-cut"></i>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Edição e Pós-Produção</h3>
+                        <p>Domínio das ferramentas de edição e técnicas de pós-produção audiovisual.</p>
+                        <div class="course-details">
+                            <div class="course-info">
+                                <span><i class="fas fa-calendar"></i> 5-7 de Abril</span>
+                                <span><i class="fas fa-clock"></i> 24h</span>
+                                <span><i class="fas fa-users"></i> 10 vagas</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-secondary">Saiba Mais</button>
+                    </div>
+                </div>
+                
+                <div class="course-card">
+                    <div class="course-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-pen-fancy"></i>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Roteiro para Cinema</h3>
+                        <p>Fundamentos da escrita cinematográfica, estrutura narrativa e desenvolvimento de personagens.</p>
+                        <div class="course-details">
+                            <div class="course-info">
+                                <span><i class="fas fa-calendar"></i> 12-14 de Abril</span>
+                                <span><i class="fas fa-clock"></i> 16h</span>
+                                <span><i class="fas fa-users"></i> 20 vagas</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-secondary">Saiba Mais</button>
+                    </div>
+                </div>
+                
+                <div class="course-card">
+                    <div class="course-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-microphone"></i>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Som Direto e Pós-Produção de Áudio</h3>
+                        <p>Técnicas de captação de som e tratamento de áudio para produções audiovisuais.</p>
+                        <div class="course-details">
+                            <div class="course-info">
+                                <span><i class="fas fa-calendar"></i> 19-21 de Abril</span>
+                                <span><i class="fas fa-clock"></i> 18h</span>
+                                <span><i class="fas fa-users"></i> 8 vagas</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-secondary">Saiba Mais</button>
+                    </div>
+                </div>
+                
+                <div class="course-card">
+                    <div class="course-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Produção Executiva</h3>
+                        <p>Gestão de projetos audiovisuais, orçamento, cronograma e coordenação de equipes.</p>
+                        <div class="course-details">
+                            <div class="course-info">
+                                <span><i class="fas fa-calendar"></i> 26-28 de Abril</span>
+                                <span><i class="fas fa-clock"></i> 15h</span>
+                                <span><i class="fas fa-users"></i> 18 vagas</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-secondary">Saiba Mais</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contato</h2>
+                <p>Entre em contato conosco</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>E-mail</h4>
+                            <p>contato@cinemanaraca.com.br</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telefone</h4>
+                            <p>(11) 99999-9999</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Endereço</h4>
+                            <p>São Paulo, SP - Brasil</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="newsletter">
+                    <h3>Newsletter</h3>
+                    <p>Receba novidades sobre nossos projetos e cursos</p>
+                    <form class="newsletter-form" id="newsletter-form">
+                        <div class="newsletter-input">
+                            <input type="email" placeholder="Seu e-mail" required>
+                            <button type="submit" class="btn btn-primary">Inscrever</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Cinema na Raça</h3>
+                    <p>Transformando histórias em cinema</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-section">
+                        <h4>Navegação</h4>
+                        <ul>
+                            <li><a href="#home">Início</a></li>
+                            <li><a href="#about">Sobre</a></li>
+                            <li><a href="#portfolio">Portfólio</a></li>
+                            <li><a href="#gallery">Galeria</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Serviços</h4>
+                        <ul>
+                            <li><a href="#casting">Casting</a></li>
+                            <li><a href="#courses">Cursos</a></li>
+                            <li><a href="#contact">Contato</a></li>
+                            <li><a href="#register">Inscrições</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Redes Sociais</h4>
+                        <div class="social-links">
+                            <a href="https://www.instagram.com/cinema_naraca/" target="_blank" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" target="_blank" aria-label="YouTube">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                            <a href="#" target="_blank" aria-label="Facebook">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                            <a href="#" target="_blank" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Cinema na Raça. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightbox-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="lightbox-media" id="lightbox-media">
+                <!-- Media content will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Mini Podcast Player -->
+    <div class="podcast-player" id="podcast-player">
+        <div class="podcast-player-header">
+            <div class="podcast-info">
+                <i class="fas fa-podcast"></i>
+                <span class="podcast-title">Cinema na Raça Podcast</span>
+            </div>
+            <button class="podcast-close" id="podcast-close">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="podcast-content">
+            <div class="podcast-episode" id="current-episode">
+                <div class="episode-info">
+                    <h4 class="episode-title">Carregando episódios...</h4>
+                    <p class="episode-description">Aguarde enquanto buscamos os últimos episódios</p>
+                    <span class="episode-date"></span>
+                </div>
+                
+                <div class="podcast-controls">
+                    <button class="control-btn" id="prev-episode" aria-label="Episódio anterior">
+                        <i class="fas fa-step-backward"></i>
+                    </button>
+                    <button class="control-btn play-pause-btn" id="play-pause" aria-label="Play/Pause">
+                        <i class="fas fa-play"></i>
+                    </button>
+                    <button class="control-btn" id="next-episode" aria-label="Próximo episódio">
+                        <i class="fas fa-step-forward"></i>
+                    </button>
+                </div>
+                
+                <div class="podcast-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                    <div class="time-info">
+                        <span class="current-time">0:00</span>
+                        <span class="total-time">0:00</span>
+                    </div>
+                </div>
+                
+                <div class="volume-control">
+                    <i class="fas fa-volume-up"></i>
+                    <input type="range" class="volume-slider" id="volume-slider" min="0" max="100" value="50">
+                </div>
+            </div>
+            
+            <div class="podcast-episodes-list" id="episodes-list">
+                <h5>Episódios Recentes</h5>
+                <div class="episodes-container">
+                    <!-- Episodes will be loaded here -->
+                </div>
+            </div>
+        </div>
+        
+        <audio id="podcast-audio" preload="none">
+            Seu navegador não suporta o elemento de áudio.
+        </audio>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/theme-toggle.js"></script>
+    <script src="js/forms.js"></script>
+    <script src="js/podcast-player.js"></script>
+</body>
+</html>
+
